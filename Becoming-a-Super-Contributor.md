@@ -1,0 +1,3 @@
+A few people have asked us how they can join the developer team. Initially, we would just add anyone who asked. Currently, we've become a bit more stricter, which also means we've removed a fair amount of people from the super contributors team. The best way to join the team is contribute as much as you can, we're looking for active, reliable developers to work on Alloy.
+
+Currently, our team setup is really simple, we only have a single team of "Super Contributors", i.e the developers. We will probably make a few more teams for the language designers, i.e people who will design the language, and write up documents, etc. If you have any other suggestions, please post an issue and label it as "discussion".
